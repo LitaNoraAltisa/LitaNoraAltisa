@@ -1,5 +1,4 @@
 ## Hallo, Saya Lita Nora Altisa 👋
 
-<!--
-Sayaadalah seorang pengembang web pemula yangbersemangat dalam menciptakan pengalaman digital yang menarik.
--->
+Saya adalah seorang pengembang web pemula yangbersemangat dalam menciptakan pengalaman digital yang menarik.
+
